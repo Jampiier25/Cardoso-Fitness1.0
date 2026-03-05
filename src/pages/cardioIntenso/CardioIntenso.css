@@ -1,0 +1,94 @@
+/* CardioIntenso.css */
+
+/* Fondo y tipografía del componente */
+.cardio-intenso {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #000000, #3a3a3a);
+  color: #f0f0f0;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* Títulos */
+.cardio-intenso h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/* Contenedor de opciones */
+.opciones-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+/* Tarjetas principales */
+.opcion-card {
+  background: linear-gradient(145deg, #1a1a1a, #2c2c2c);
+  border-radius: 15px;
+  padding: 20px;
+  width: 260px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.opcion-card h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.opcion-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.7);
+  background: linear-gradient(145deg, #2c2c2c, #1a1a1a);
+}
+
+/* Contenedor de niveles */
+.niveles-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Tarjetas de niveles */
+.nivel-card {
+  background: linear-gradient(135deg, #2a2a2a, #1f1f1f);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  transition: all 0.3s ease;
+}
+
+.nivel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.7);
+}
+
+.nivel-card h3 {
+  color: #ff9900;
+  margin-bottom: 10px;
+}
+
+.nivel-card ul {
+  list-style-type: square;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.nivel-card li {
+  margin-bottom: 5px;
+  color: #dddddd;
+}
+
+.nivel-card p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #cccccc;
+  line-height: 1.4;
+}

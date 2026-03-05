@@ -1,0 +1,51 @@
+.contact-section{
+  max-width:1000px;
+  margin:auto;
+  padding:2rem;
+  text-align:center;
+  color:white;
+}
+
+.contact-cards{
+  margin-top:2rem;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:2rem;
+}
+
+.contact-card{
+  background:#1a1a1a;
+  padding:2rem;
+  border-radius:12px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.5);
+  transition:transform 0.3s ease;
+}
+
+.contact-card:hover{
+  transform:translateY(-6px);
+}
+
+.contact-btn{
+  display:inline-block;
+  margin-top:1rem;
+  padding:10px 20px;
+  background:#61dafb;
+  color:black;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.instagram-logo{
+  width:60px;
+  margin-top:10px;
+}
+
+.instagram-link{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-decoration:none;
+  color:white;
+  gap:10px;
+}

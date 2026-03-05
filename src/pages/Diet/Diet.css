@@ -1,0 +1,51 @@
+.diet-section {
+  padding: 2rem;
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.diet-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.diet-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 250px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.diet-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: #ffffff33;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.8), 0 0 15px rgba(255,255,255,0.1);
+}
+
+.diet-card.selected {
+  border-color: #61dafb;
+  box-shadow: 0 0 20px #61dafb66;
+}
+
+.diet-details {
+  margin-top: 2rem;
+  text-align: left;
+  display: inline-block;
+  background: #222;
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 500px;
+}
+
+.diet-details ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}

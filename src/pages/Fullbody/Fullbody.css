@@ -1,0 +1,162 @@
+/* Contenedor general */
+.fb-section {
+  padding: 2rem;
+  background: linear-gradient(135deg, #000000, #555555); /* negro -> gris -> blanco */
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Centrado del contenido */
+.fb-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Título principal */
+.fb-title {
+  text-align: center;
+  color: #fff;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* Subtítulo */
+.fb-subtitle {
+  text-align: center;
+  color: #ddd;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+/* Cards de niveles */
+.fb-nivel-cards {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.fb-nivel-card {
+  cursor: pointer;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #333, #777);
+  color: #fff;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  flex: 1;
+  max-width: 150px;
+}
+
+.fb-nivel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, #555, #999);
+}
+
+/* Botón de volver */
+.fb-volver-btn {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.fb-volver-btn button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #423c3c;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.fb-volver-btn button:hover {
+  background-color: #6b6868;
+  transform: translateY(-2px);
+}
+
+/* Sección de rutina (Upper/Lower Body) */
+.fb-seccion-rutina {
+  margin-bottom: 2rem;
+}
+
+.fb-seccion-rutina h3 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Contenedor de ejercicios */
+.fb-ejercicios-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* Card de ejercicio */
+.fb-ejercicio-card {
+  border-radius: 12px;
+  padding: 1rem;
+  width: 200px;
+  text-align: center;
+  background: linear-gradient(135deg, #f8f7f7, #fcfbfb);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.fb-ejercicio-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  object-fit: cover;
+}
+
+.fb-ejercicio-card h4 {
+  margin: 0.5rem 0 0.3rem 0;
+  font-size: 1.1rem;
+}
+
+.fb-ejercicio-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+
+/* Hover en card de ejercicio */
+.fb-ejercicio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, #fcfcfc, #faf8f8);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fb-nivel-card {
+    max-width: 120px;
+    padding: 0.8rem 1.5rem;
+  }
+
+  .fb-ejercicio-card {
+    width: 160px;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .fb-section {
+    padding: 1rem;
+  }
+
+  .fb-title {
+    font-size: 1.8rem;
+  }
+
+  .fb-subtitle {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,69 @@
+.books-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #111;
+  color: #fff;
+}
+
+.books-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.book-card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(255,255,255,0.1);
+}
+
+.book-quote {
+  font-style: italic;
+  color: #ccc;
+  margin: 1rem 0;
+}
+
+.book-month {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #61dafb;
+}
+
+.book-detail {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  text-align: left;
+}
+
+.book-summary {
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+.back-button {
+  background-color: #222;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #444;
+}

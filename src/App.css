@@ -1,0 +1,120 @@
+/* Reset básico */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+  
+/* Altura completa de la página */
+html, body {
+height: 100%;
+}
+
+/* Fondo general */
+body {
+background: linear-gradient(180deg, #534f4f, #111111);
+font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Contenedor principal */
+#root {
+max-width: 1200px;
+margin: auto;
+padding: 2rem;
+text-align: center;
+}
+
+/* Logo */
+.logo {
+height: 6em;
+padding: 1.5em;
+transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo:hover {
+transform: scale(1.08);
+filter: drop-shadow(0 0 10px rgba(255,255,255,0.4));
+}
+
+/* Tarjetas */
+.card {
+background: #1a1a1a;
+border-radius: 12px;
+padding: 2rem;
+margin: 1rem;
+border: 1px solid #2a2a2a;
+
+box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+
+transition:
+transform 0.35s ease,
+box-shadow 0.35s ease,
+border 0.35s ease;
+}
+
+/* Hover elegante */
+.card:hover {
+transform: translateY(-10px) scale(1.02);
+border: 1px solid #ffffff33;
+box-shadow:
+0 20px 40px rgba(0,0,0,0.8),
+0 0 15px rgba(255,255,255,0.1);
+}
+
+/* Texto secundario */
+.read-the-docs {
+color: #9ca3af;
+}
+
+/* Animación del logo */
+@keyframes logo-spin {
+from {
+transform: rotate(0deg);
+}
+to {
+transform: rotate(360deg);
+}
+}
+
+/* Animación opcional */
+@media (prefers-reduced-motion: no-preference) {
+.logo.spin {
+animation: logo-spin infinite 20s linear;
+}
+}
+
+/* Botones modernos */
+button {
+background: #5c5b5b83;
+color: #000;
+border: none;
+padding: 0.8rem 1.6rem;
+border-radius: 8px;
+font-weight: 600;
+cursor: pointer;
+
+transition:
+transform 0.2s ease,
+background 0.3s ease,
+box-shadow 0.3s ease;
+}
+
+button:hover {
+background: #d1d5db;
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(255,255,255,0.2);
+}
+
+a{
+  color: #645e5e48;
+}
+
+.welcome{
+  color: #ffffff;
+}
+
+#home h2{
+  color: #ffffff;
+  padding: 1%;
+}

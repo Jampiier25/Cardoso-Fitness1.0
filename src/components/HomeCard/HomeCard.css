@@ -1,0 +1,33 @@
+/* RoutineCard.css */
+
+/* Tarjeta encapsulada para evitar conflictos */
+.routine-card {
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 220px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #000000, #3a3a3a, #5c5454); /* gradiente negro-blanco-gris */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+  transition: all 0.3s ease;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.routine-card h3 {
+  color: #ffd000; /* destaca el título */
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.routine-card p {
+  color: #dddddd;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Hover interactivo */
+.routine-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.7);
+  background: linear-gradient(135deg, #1a1a1a, #2c2c2c, #b4aeae8c);
+}
